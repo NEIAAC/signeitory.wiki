@@ -35,7 +35,7 @@ Instructions on how to configure inputs for customizing document attributes and 
 * PDFs, images, Word, PowerPoint and many other file types are allowed, see [here](https://pymupdf.readthedocs.io/en/latest/about.html) for the full list.
 
 ### Table
-* Pick a table file to get dynamic content from.
+* Pick a table file to get dynamic content from, both CSV and modern spreadsheet files are accepted.
 * Each row represents a string to be written, the first row is used to get the column names and is therefore skipped/reserved.
 
 ### Output Directory
@@ -47,7 +47,9 @@ Recommendations before processing documents:
 
 * Test configurations with a small set of data before running with a larger set.
 * Monitor the log output for error messages, which will be highlighted in red.
+* Remember that the first row of the given table is skipped and considered as the _headers_ row!
 * The output file will always be a `.pdf`, you can use externals tools to convert this back to the original format if needed.
+* Refer to the examples in [this folder](https://github.com/NEIAAC/signeitory/tree/main/example) if further guidance is needed.
 
 # Troubleshooting
 
