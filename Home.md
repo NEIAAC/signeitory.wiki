@@ -52,4 +52,4 @@ Recommendations before processing documents:
 Common issues and solutions.
 
 ### Placement mistakes
-* It is expected to not get correct placement on the first try, keep changing the coordinates and retrying until the text is written where it should be.
+* It is expected to not get correct text placement on the first try, keep changing the coordinates and retrying until the text is written where it should be.
