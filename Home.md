@@ -32,6 +32,7 @@ Instructions on how to configure inputs for customizing document attributes and 
 
 ### Document
 * Select the document file where the text will be added.
+* PDFs, images, Word, PowerPoint and many other file types are allowed, see [here](https://pymupdf.readthedocs.io/en/latest/about.html) for the full list.
 
 ### Table
 * Pick a table file to get dynamic content from.
@@ -46,6 +47,7 @@ Recommendations before processing documents:
 
 * Test configurations with a small set of data before running with a larger set.
 * Monitor the log output for error messages, which will be highlighted in red.
+* The output file will always be a `.pdf`, you can use externals tools to convert this back to the original format if needed.
 
 # Troubleshooting
 
