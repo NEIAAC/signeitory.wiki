@@ -4,21 +4,17 @@ Instructions on how to configure inputs for customizing document attributes and 
 
 ### X Coordinate
 * Specifies the X coordinate position where the text will be placed on the document.
-* Default value is `50.0` pixels.
 
 ### Y Coordinate
 * Specifies the Y coordinate position where the text will be placed on the document.
-* Default value is `50.0` pixels.
 
 ### Rotation
 * Sets the rotation of the text.
 * Available options: `0`, `90`, `180`, and `270` degrees.
-* Default value is `0` degrees.
 
 ### Size
 * Adjusts the font size for the text.
 * Range: `1` to `9999`.
-* Default value is `16` points.
 
 ### Page Number
 * Indicates the page on which to place the text.
